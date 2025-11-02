@@ -1,0 +1,14 @@
+C:\Users\ACER\source\repos\assign12\assign12\bin\Debug\net8.0\assign12.exe
+C:\Users\ACER\source\repos\assign12\assign12\bin\Debug\net8.0\assign12.deps.json
+C:\Users\ACER\source\repos\assign12\assign12\bin\Debug\net8.0\assign12.runtimeconfig.json
+C:\Users\ACER\source\repos\assign12\assign12\bin\Debug\net8.0\assign12.dll
+C:\Users\ACER\source\repos\assign12\assign12\bin\Debug\net8.0\assign12.pdb
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.AssemblyInfoInputs.cache
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.AssemblyInfo.cs
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.dll
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\refint\assign12.dll
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.pdb
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\assign12.genruntimeconfig.cache
+C:\Users\ACER\source\repos\assign12\assign12\obj\Debug\net8.0\ref\assign12.dll
